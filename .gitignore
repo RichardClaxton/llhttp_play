@@ -1,0 +1,19 @@
+# ==========================================
+# 1. Build Artifacts & Binaries
+# ==========================================
+# The final executable
+play
+
+# Object files and tracking files from compilation
+*.o
+*.obj
+*.d
+
+# Static and dynamic libraries (just in case)
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# ==========================================
